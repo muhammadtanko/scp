@@ -75,7 +75,9 @@ export default function AboutPage() {
             </blockquote>
           </div>
           <PhotoSlot
-            label="Hajia Badiya Inuwa in action"
+            src="/images/IMG-8.jpeg"
+            label="Hajia Badiya Inuwa handing a World Sickle Cell Day gift bag to a patient in a hospital bed"
+            imageClassName="object-[22%_50%]"
             className="aspect-[4/5] max-w-[480px] justify-self-center rounded-[240px_240px_28px_28px] bg-[#e4d6c4] text-[#5f554b]"
           />
         </Container>
@@ -113,8 +115,10 @@ export default function AboutPage() {
             </p>
           </div>
           <PhotoSlot
-            label="Group photo of Hajia Badiya Inuwa and the foundation team"
-            className="aspect-[4/3] rounded-[28px] sm:aspect-[21/9]"
+            src="/images/IMG-6.jpeg"
+            label="Six members of the foundation team in matching patterned outfits"
+            className="aspect-[21/9] rounded-[28px]"
+            sizes="100vw"
           />
         </Container>
       </section>

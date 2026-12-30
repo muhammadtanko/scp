@@ -34,19 +34,27 @@ const clinicTags = ["Health talks", "Counselling", "Screening", "Free medication
 
 const gallery = [
   {
-    label: "Hospital visits, partnerships or patient empowerment",
+    src: "/images/IMG-5.jpeg",
+    label: "Foundation members walking through hospital grounds in conversation with a man in a white kaftan",
+    position: "object-left",
     caption: "Working with patients, families and partners to improve wellbeing and strengthen support.",
   },
   {
-    label: "Community awareness and sensitisation",
+    src: "/images/IMG-9.jpeg",
+    label: "A foundation member speaking to women and children at an outdoor gathering",
+    position: "object-[50%_8%]",
     caption: "Taking sickle cell education and awareness into schools and communities.",
   },
   {
-    label: "Medication and patient support",
+    src: "/images/IMG-8.jpeg",
+    label: "Hajia Badiya Inuwa giving a gift bag to a patient in a hospital bed",
+    position: "object-center",
     caption: "Providing routine and life-supportive medication and assistance to patients in need.",
   },
   {
-    label: "Weekly clinic activities",
+    src: "/images/IMG-7.jpeg",
+    label: "A foundation member and a health worker attending to a patient",
+    position: "object-center",
     caption: "Supporting registered patients through health talks, counselling, screening and medication distribution.",
   },
 ];
@@ -91,7 +99,12 @@ export default function OurWorkPage() {
       <section className="py-16 md:py-24">
         <Container>
           <div className={cn(grid.split420, "overflow-hidden rounded-[32px] bg-ink text-white")}>
-            <PhotoSlot label="Wednesday clinic photo" className="h-full min-h-[440px] bg-[#2e2925] text-[#bdb4a9]" />
+            <PhotoSlot
+              src="/images/IMG-2.jpeg"
+              label="A foundation member in a white coat leaning in to speak with a patient on a drip"
+              className="h-full min-h-[440px] bg-[#2e2925] text-[#bdb4a9]"
+              imageClassName="object-[48%_50%] origin-top scale-[1.03]"
+            />
             <div className="flex flex-col gap-5 px-7 py-10 md:px-[52px] md:py-14">
               <Pill>Our Wednesday Clinic</Pill>
               <H2 className="text-[clamp(32px,3.4vw,44px)] tracking-normal">Weekly Clinics: Making Time for Care.</H2>
@@ -148,7 +161,12 @@ export default function OurWorkPage() {
           <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-x-6 gap-y-8">
             {gallery.map((g) => (
               <figure key={g.label} className="m-0 flex flex-col gap-3.5">
-                <PhotoSlot label={g.label} className="aspect-[3/2] rounded-[22px]" />
+                <PhotoSlot
+                  src={g.src}
+                  label={g.label}
+                  className="aspect-video rounded-[22px]"
+                  imageClassName={g.position}
+                />
                 <figcaption className="text-base leading-normal text-body">{g.caption}</figcaption>
               </figure>
             ))}

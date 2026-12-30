@@ -29,15 +29,14 @@ npm start        # serve the production build
 
 ## Adding photos
 
-Every photo spot is a `<PhotoSlot label="…" />`. Put the image in `public/` (for example `public/photos/founder.jpg`) and pass it in:
+Every photo spot is a `<PhotoSlot label="…" />`. Put the image in `public/` (photos live in `public/images/`) and pass it in:
 
 ```tsx
-<PhotoSlot label="Portrait of Hajia Badiya Inuwa" src="/photos/founder.jpg" className="…" />
+<PhotoSlot label="What the photo shows" src="/images/IMG-1.jpeg" className="…" imageClassName="object-[50%_20%]" />
 ```
 
-The label becomes the image's alt text.
+The label becomes the image's alt text. `imageClassName` is optional and sets which part of the photo stays visible when it is cropped.
 
 ## Still to fill in
 
 - Two `[NUMBER]` impact figures on the Our Work page.
-- Photos for all photo spots.

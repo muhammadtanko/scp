@@ -7,7 +7,7 @@ export function cn(...classes: (string | false | null | undefined)[]) {
 }
 
 export function Container({ className, children }: { className?: string; children: ReactNode }) {
-  return <div className={cn("mx-auto w-full max-w-[1200px] px-5 md:px-8", className)}>{children}</div>;
+  return <div className={cn("w-full px-5 md:px-10 xl:px-16 2xl:px-24", className)}>{children}</div>;
 }
 
 /** Green double-bar label shown above section headings. */
@@ -108,10 +108,17 @@ export function PhotoSlot({
   label,
   src,
   className,
+  imageClassName,
+  sizes = "(max-width: 960px) 100vw, 50vw",
+  preload = false,
 }: {
   label: string;
   src?: string;
   className?: string;
+  /** Extra classes for the image itself, e.g. an `object-[x_y]` focal point. */
+  imageClassName?: string;
+  sizes?: string;
+  preload?: boolean;
 }) {
   return (
     <div
@@ -121,7 +128,14 @@ export function PhotoSlot({
       )}
     >
       {src ? (
-        <Image src={src} alt={label} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+        <Image
+          src={src}
+          alt={label}
+          fill
+          sizes={sizes}
+          preload={preload}
+          className={cn("object-cover", imageClassName)}
+        />
       ) : (
         label
       )}

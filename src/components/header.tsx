@@ -13,8 +13,6 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => setOpen(false), [pathname]);
-
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 4);
     onScroll();
@@ -68,6 +66,9 @@ export function Header() {
         <nav
           id="main-nav"
           aria-label="Main"
+          onClick={(e) => {
+            if ((e.target as HTMLElement).closest("a")) setOpen(false);
+          }}
           className={cn(
             "absolute inset-x-0 top-full flex-col items-stretch border-b border-line bg-cream px-5 pt-2 pb-5 shadow-[0_12px_24px_rgba(22,20,18,.08)]",
             "lg:static lg:flex lg:flex-row lg:flex-wrap lg:items-center lg:gap-x-7 lg:gap-y-1 lg:border-0 lg:p-0 lg:shadow-none",

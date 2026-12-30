@@ -67,10 +67,12 @@ export default function HomePage() {
           </div>
           <div className="relative">
             <PhotoSlot
-              label="Founder and team photo, at the foundation or on a clinic day"
-              className="aspect-[5/4] rounded-[28px]"
+              src="/images/IMG-3.jpeg"
+              label="Foundation team members standing together outside a hospital's Accident and Emergency entrance"
+              className="aspect-video rounded-[28px]"
+              preload
             />
-            <div className="absolute -bottom-[26px] left-2 flex flex-col gap-0.5 rounded-[18px] bg-ink px-[22px] py-4 text-white sm:-left-[18px]">
+            <div className="absolute -bottom-14 left-2 sm:-bottom-[26px] flex flex-col gap-0.5 rounded-[18px] bg-ink px-[22px] py-4 text-white sm:-left-[18px]">
               <span className="font-display text-[30px] leading-none font-extrabold">18 years</span>
               <span className="text-[13px] text-[#d9d1c7]">of service to the needy</span>
             </div>
@@ -82,7 +84,8 @@ export default function HomePage() {
       <section className="bg-sand py-16 md:py-24">
         <Container className={cn(grid.split400, "items-center gap-16")}>
           <PhotoSlot
-            label="Portrait of Hajia Badiya Inuwa"
+            src="/images/IMG-4.jpeg"
+            label="Hajia Badiya Inuwa, founder of the foundation, speaking into a microphone"
             className="aspect-[4/5] max-w-[460px] justify-self-center rounded-[240px_240px_28px_28px] bg-[#e4d6c4] text-[#5f554b]"
           />
           <div className="flex flex-col gap-5">
@@ -146,7 +149,8 @@ export default function HomePage() {
               ))}
             </div>
             <PhotoSlot
-              label="Wednesday clinic day: consultation, team at work or clinic environment"
+              src="/images/IMG-9.jpeg"
+              label="A foundation member in a white coat giving a talk to seated women and children"
               className="h-full min-h-[420px] bg-[#2e2925] text-[#bdb4a9]"
             />
           </div>
@@ -177,7 +181,12 @@ export default function HomePage() {
                 See our impact
               </MoreLink>
             </div>
-            <PhotoSlot label="Impact photo" className="aspect-square rounded-full bg-[#a82222] p-12 text-brand-mist" />
+            <PhotoSlot
+              src="/images/IMG-1.jpeg"
+              label="Two smiling women holding a World Sickle Cell Day 2024 gift bag"
+              className="aspect-square rounded-full bg-[#a82222] p-12 text-brand-mist"
+              imageClassName="origin-bottom scale-[1.03]"
+            />
           </div>
           <div className="flex flex-wrap items-center justify-between gap-6 rounded-[28px] bg-cream px-6 py-8 text-ink md:px-11 md:py-10">
             <p className="m-0 flex-[1_1_520px] font-display text-[22px] leading-[1.45] font-semibold">
